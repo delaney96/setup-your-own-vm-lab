@@ -1,7 +1,6 @@
 # Create a VM lab
 
 ## Your first VM
-___
 - My Ubuntu VM OS is running Ubuntu 24.02.2 LTS
  
 - There weren't any challenges during the VM setup itself, aside from deciding how much memory to use.That being said, once the setup via Virtualbox was finished I did have issues with the next steps. The Ubuntu installer often reccomended I update the installer itself, cutting off the installation process. It took me multiple tries to realise I hadn't ever actually finished the installation, thinking I had messed up somewhere else. 
@@ -18,7 +17,6 @@ ___
 
 
 ## Your second VM
-___
 - My Windows VM is running Windows 10 Home version 22H2
 
 - I found shortly after starting just how much more memory was required than Ubuntu for a smooth experience with Windows 10. During setup, I also found that I had to disconnect the internet entirely from the VM so I could bypass having to create a new Microsoft account, or use my own.
